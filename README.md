@@ -3,33 +3,28 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=18&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Physics+%26+Astrophysics+Modeling;Space+Engineering+%26+Earth+Observation;Scientific+Writing+%26+Publishing;Software+%26+Sensor+Systems" alt="Focus areas" />
-</div>
 
-<div align="center">
-
-  [![Followers](https://img.shields.io/github/followers/Adel-333?label=Followers&style=flat-square&color=0284c7)](https://github.com/Adel-333)
-  [![Repositories](https://img.shields.io/badge/Repositories-12-059669?style=flat-square)](https://github.com/Adel-333?tab=repositories)
-  [![Contributions](https://img.shields.io/badge/Contributions-180%2B-6366f1?style=flat-square)](https://github.com/Adel-333)
-  [![License: MIT](https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square)](https://opensource.org/licenses/MIT)
-  [![Email](https://img.shields.io/badge/Contact-adilwasfy5096%40gmail.com-ea580c?style=flat-square&logo=gmail&logoColor=white)](mailto:adilwasfy5096@gmail.com)
+  [![Followers](https://img.shields.io/github/followers/Adel-333?label=Followers&style=flat-square&color=1f6feb)](https://github.com/Adel-333)
+  [![Repositories](https://img.shields.io/badge/Repositories-12-238636?style=flat-square)](https://github.com/Adel-333?tab=repositories)
+  [![Contributions](https://img.shields.io/badge/Contributions-180%2B-30363d?style=flat-square)](https://github.com/Adel-333)
+  [![Email](https://img.shields.io/badge/Email-adilwasfy5096%40gmail.com-30363d?style=flat-square&logo=gmail&logoColor=white)](mailto:adilwasfy5096@gmail.com)
 
 </div>
 
 ---
 
-### What I Work On
+### About
 
 I study physics and astronomy while building software around space data. Writing and publishing scientific material takes up just as much of my time as coding does.
 
 - **Physics & Astrophysics:** Two-component King models for primordial black holes in globular clusters, verified with direct N-body runs in REBOUND. I also teach astrophotography workshops.
 - **Space Engineering & Earth Observation:** Processing Planet Tanager-1 hyperspectral scenes alongside Sentinel-2 L2A time stacks to monitor water quality and track Earth system trends.
 - **Writing & Publishing:** Authoring LaTeX handbooks and managing the publication portal for the Young Physicists Writing Committee (YPWC).
-- **Software & Hardware:** Full-stack web apps in TypeScript with React and Firebase, connected to microcontroller sensor setups on Arduino or Raspberry Pi Pico 2 W.
+- **Software & Hardware:** Web apps in TypeScript with React and Firebase, connected to microcontroller sensor setups on Arduino or Raspberry Pi Pico 2 W.
 
 ---
 
-### Tools I Use
+### Tools
 
 <div align="center">
   <a href="https://skillicons.dev">
@@ -50,87 +45,33 @@ I study physics and astronomy while building software around space data. Writing
 
 ### Projects
 
-#### [Earth System Trend Detective (Error 404)](https://github.com/Adel-333/Error-404-Earth-System-Trend-Detective)
-Built with Team Error 404 for the 2026 NASA Space Apps Challenge. It is a TypeScript web app for inspecting Earth observation records over time.
-
-`NASA Space Apps 2026` · `TypeScript` · `Earth Observation`
-
----
-
-#### [SkinSnap](https://github.com/Adel-333/SkinSnap)
-A photo-first skin screening prototype. A Raspberry Pi Pico 2 W rig gates distance and lighting before sending frames to an EfficientNet-B2 ONNX model running behind FastAPI and Firebase.
-
-`JavaScript` · `Python` · `ONNX` · `Pico 2 W`
-
----
-
-#### [AQUASPECT](https://github.com/Adel-333/AQUASPECT)
-A Python pipeline that converts Planet Tanager-1 hyperspectral bands and Sentinel-2 L2A data into water quality metrics.
-
-`Python` · `Tanager-1 & Sentinel-2` · `MIT`
-
----
-
-#### [GAAC Platform](https://github.com/Adel-333/GAAC)
-The exam engine for the Global Astronomy & Astrophysics Challenge. It manages team accounts with proctoring checks, automated grading, and QR certificate verification.
-
-`JavaScript` · `Firebase` · `Vercel`
-
----
-
-#### [king-pbh-validation](https://github.com/Adel-333/king-pbh-validation)
-Numerical solvers for two-component King models (stars plus primordial black holes) checked against N-body leapfrog simulations in REBOUND.
-
-`Python` · `REBOUND` · `Astrophysics`
-
----
-
-#### [YPWC Publication Site](https://github.com/Adel-333/YPWC-Publication-Site)
-Digital publishing portal for the Young Physicists Writing Committee (YPWC) where we host research papers and handbook volumes.
-
-`TypeScript` · `Python` · `LaTeX`
-
----
-
-#### [AstraVale Workshop](https://github.com/Adel-333/astro-workshop)
-Workshop site built with a Three.js starfield for teaching astrophotography.
-
-`JavaScript` · `Three.js` · `CSS`
-
----
-
-#### [Chem Trace](https://github.com/Adel-333/Chem--Trace)
-Arduino sensor telemetry setup built with MQ-135 and MQ-2 gas arrays for ammonia and hydrogen detection at 95.57% test accuracy.
-
-`Arduino` · `MQ-135 / MQ-2`
+- **[Earth System Trend Detective (Error 404)](https://github.com/Adel-333/Error-404-Earth-System-Trend-Detective)** — Built with Team Error 404 for the 2026 NASA Space Apps Challenge. A TypeScript web app for inspecting Earth observation records over time.
+- **[SkinSnap](https://github.com/Adel-333/SkinSnap)** — Photo-first skin screening prototype. A Raspberry Pi Pico 2 W rig gates distance and lighting before sending frames to an EfficientNet-B2 ONNX model running behind FastAPI and Firebase.
+- **[AQUASPECT](https://github.com/Adel-333/AQUASPECT)** — Python pipeline that converts Planet Tanager-1 hyperspectral bands and Sentinel-2 L2A data into water quality metrics.
+- **[GAAC Platform](https://github.com/Adel-333/GAAC)** — Exam engine for the Global Astronomy & Astrophysics Challenge. Manages team accounts with proctoring checks, automated grading, and QR certificate verification.
+- **[king-pbh-validation](https://github.com/Adel-333/king-pbh-validation)** — Numerical solvers for two-component King models (stars plus primordial black holes) checked against N-body leapfrog simulations in REBOUND.
+- **[YPWC Publication Site](https://github.com/Adel-333/YPWC-Publication-Site)** — Digital publishing portal for the Young Physicists Writing Committee (YPWC) where we host research papers and handbook volumes.
+- **[AstraVale Workshop](https://github.com/Adel-333/astro-workshop)** — Workshop site built with a Three.js starfield for teaching astrophotography.
+- **[Chem Trace](https://github.com/Adel-333/Chem--Trace)** — Arduino sensor telemetry setup built with MQ-135 and MQ-2 gas arrays for ammonia and hydrogen detection at 95.57% test accuracy.
 
 ---
 
 ### GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=Adel-333&show_icons=true&hide_rank=true&hide=issues,prs&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Adel-333&show_icons=true&hide_rank=true&hide=issues,prs&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
   <br /><br />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adel-333&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="Streak Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adel-333&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff" alt="Streak Stats" />
   <br /><br />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook,html&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook,html&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
 </div>
 
 ---
 
 ### Contact
 
-<div align="center">
-
-  <a href="mailto:adilwasfy5096@gmail.com">
-    <img src="https://img.shields.io/badge/Email-adilwasfy5096%40gmail.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Adel-333">
-    <img src="https://img.shields.io/badge/GitHub-Adel--333-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-
-</div>
+- Email: [adilwasfy5096@gmail.com](mailto:adilwasfy5096@gmail.com)
+- GitHub: [github.com/Adel-333](https://github.com/Adel-333)
 
 <br />
 

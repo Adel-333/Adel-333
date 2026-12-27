@@ -1,33 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 90" width="1200" height="90" role="img" aria-label="Footer">
   <defs>
     <linearGradient id="fgDark" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#072c4a">
-        <animate attributeName="stop-color" values="#072c4a;#0369a1;#072c4a" dur="2.4s" repeatCount="indefinite" />
+      <stop offset="0%" stop-color="#0a2e4d">
+        <animate attributeName="stop-color" values="#0a2e4d;#0f436e;#0a2e4d" dur="7s" repeatCount="indefinite" />
       </stop>
-      <stop offset="50%" stop-color="#0b1a36">
-        <animate attributeName="stop-color" values="#0b1a36;#0c3866;#0b1a36" dur="2.4s" repeatCount="indefinite" />
+      <stop offset="50%" stop-color="#0e1e38">
+        <animate attributeName="stop-color" values="#0e1e38;#122a4d;#0e1e38" dur="7s" repeatCount="indefinite" />
       </stop>
-      <stop offset="100%" stop-color="#050a18">
-        <animate attributeName="stop-color" values="#050a18;#081735;#050a18" dur="2.4s" repeatCount="indefinite" />
+      <stop offset="100%" stop-color="#070d1b">
+        <animate attributeName="stop-color" values="#070d1b;#0c1932;#070d1b" dur="7s" repeatCount="indefinite" />
       </stop>
     </linearGradient>
     <linearGradient id="fgWave" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0b1329" stop-opacity="0.55" />
-      <stop offset="50%" stop-color="#0284c7" stop-opacity="0.4" />
-      <stop offset="100%" stop-color="#08142c" stop-opacity="0.55" />
+      <stop offset="0%" stop-color="#0b1329" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#0c3c61" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#09152b" stop-opacity="0.5" />
     </linearGradient>
     <style>
-      .fw1 { animation: fdrift1 1.6s linear infinite; will-change: transform; }
-      .fw2 { animation: fdrift2 2.0s linear infinite; will-change: transform; }
+      .fw1 { animation: fdrift1 7s linear infinite; will-change: transform; }
+      .fw2 { animation: fdrift2 9.5s linear infinite; will-change: transform; }
       @keyframes fdrift1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-400px); } }
       @keyframes fdrift2 { 0% { transform: translateX(-400px); } 100% { transform: translateX(0px); } }
     </style>
   </defs>
   <clipPath id="fc">
-    <rect x="0" y="0" width="1200" height="100" />
+    <rect x="0" y="0" width="1200" height="90" />
   </clipPath>
   <g clip-path="url(#fc)">
-    <path class="fw1" d="M0,42 Q100,4 200,42 T400,42 T600,42 T800,42 T1000,42 T1200,42 T1400,42 T1600,42 T1800,42 T2000,42 L2000,100 L0,100 Z" fill="url(#fgDark)" />
-    <path class="fw2" d="M0,50 Q100,16 200,50 T400,50 T600,50 T800,50 T1000,50 T1200,50 T1400,50 T1600,50 T1800,50 T2000,50 L2000,100 L0,100 Z" fill="url(#fgWave)" />
+    <path class="fw1" d="M0,38 Q100,12 200,38 T400,38 T600,38 T800,38 T1000,38 T1200,38 T1400,38 T1600,38 T1800,38 T2000,38 L2000,90 L0,90 Z" fill="url(#fgDark)" />
+    <path class="fw2" d="M0,46 Q100,22 200,46 T400,46 T600,46 T800,46 T1000,46 T1200,46 T1400,46 T1600,46 T1800,46 T2000,46 L2000,90 L0,90 Z" fill="url(#fgWave)" />
   </g>
 </svg>
