@@ -1,16 +1,16 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1329,50:1e293b,100:0369a1&height=220&section=header&text=Adel%20Mohamed&fontSize=42&fontAlignY=38&fontColor=f8fafc&desc=Computational%20Astrophysics%20%7C%20Remote%20Sensing%20%7C%20Full-Stack%20Systems&descFontSize=16&descAlignY=62&descColor=94a3b8" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1329,50:1e293b,100:0369a1&height=220&section=header&text=Adel%20Mohamed&fontSize=42&fontAlignY=38&fontColor=f8fafc&desc=Physics%20%26%20Astronomy%20%7C%20Space%20Engineering%20%7C%20Writing%20%26%20Software&descFontSize=16&descAlignY=62&descColor=94a3b8" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Astrophysical+Dynamical+Modeling+%26+N-Body+Validation;Earth+Observation+%26+Hyperspectral+Screening;Proctored+Examination+Engines+%26+Web+Platforms;Scientific+Computing+%26+Sensor+Telemetry" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Physics%2C+Astronomy+%26+Astrophysical+Modeling;Space+Engineering+%26+Earth+Observation+Systems;Scientific+Writing%2C+Research+%26+Publishing;Full-Stack+Software+%26+Hardware+Telemetry" alt="Typing Animation" />
 </div>
 
 <div align="center">
 
   [![GitHub followers](https://img.shields.io/github/followers/Adel-333?label=Followers&style=flat-square&color=0284c7)](https://github.com/Adel-333)
-  [![Repositories](https://img.shields.io/badge/Repositories-Public-059669?style=flat-square)](https://github.com/Adel-333?tab=repositories)
-  [![Contributions](https://img.shields.io/badge/Contributions-1500%2B_Commits-6366f1?style=flat-square)](https://github.com/Adel-333)
+  [![Repositories](https://img.shields.io/badge/Repositories-12-059669?style=flat-square)](https://github.com/Adel-333?tab=repositories)
+  [![Contributions](https://img.shields.io/badge/Contributions-180%2B-6366f1?style=flat-square)](https://github.com/Adel-333)
   [![License: MIT](https://img.shields.io/badge/License-MIT-3b82f6?style=flat-square)](https://opensource.org/licenses/MIT)
   [![Email](https://img.shields.io/badge/Contact-adilwasfy5096%40gmail.com-ea580c?style=flat-square&logo=gmail&logoColor=white)](mailto:adilwasfy5096@gmail.com)
 
@@ -20,9 +20,10 @@
 
 ### Focus Areas
 
-- **Astrophysics & Scientific Computing**: Dynamical modeling of primordial black holes in globular clusters using two-component King models and direct N-body leapfrog validations in REBOUND.
-- **Earth Observation & Remote Sensing**: Hyperspectral data processing (Planet Tanager-1, 426 bands) and multispectral time stacks (Sentinel-2 L2A) for water quality proxies and anomaly detection.
-- **Systems & Web Engineering**: Production examination engines with real-time proctoring telemetry, Firebase backend architectures, and Three.js 3D web visualizations.
+- **Physics, Astronomy & Astrophysics**: Dynamical modeling of primordial black holes in globular clusters using two-component King models, direct N-body leapfrog validations in REBOUND, and astrophotography outreach.
+- **Space Engineering & Earth Observation**: Satellite remote sensing, hyperspectral data processing (Planet Tanager-1, 426 bands), multispectral time stacks (Sentinel-2 L2A), and Earth system trend analysis for space applications.
+- **Scientific Writing & Publishing**: Authoring and editing research papers, technical handbooks, academic portfolios in LaTeX, and building digital publication portals for young physicists.
+- **Software & Hardware-Integrated Systems**: Full-stack web platforms (React, Next.js, TypeScript, Firebase), AI-assisted screening pipelines, and microcontroller sensor telemetry systems.
 
 ---
 
@@ -30,12 +31,12 @@
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,cpp,c,html,css,tailwind,react,nextjs,nodejs,express,firebase&perline=13" alt="Tech Stack Row 1" />
+    <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,tailwind,react,nextjs,vite,nodejs,firebase&perline=11" alt="Tech Stack Row 1" />
   </a>
 </div>
 <div align="center" style="margin-top: 6px;">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=vercel,git,github,linux,bash,vscode,canva,figma,postman,arduino,latex,markdown&perline=12" alt="Tech Stack Row 2" />
+    <img src="https://skillicons.dev/icons?i=windows,vscode,git,github,vercel,canva,figma,arduino,latex,markdown&perline=10" alt="Tech Stack Row 2" />
   </a>
 </div>
 
@@ -43,16 +44,36 @@
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **Scientific Computing & Data** | Python, NumPy, SciPy, Matplotlib, REBOUND, Pandas, HDF5, STAC API, LaTeX, Jupyter |
-| **Frontend & UI Design** | TypeScript, JavaScript, Next.js 15, React 19, Tailwind CSS, Three.js, HTML5 Canvas, Canva, Figma |
-| **Backend & Cloud Infrastructure** | Node.js, Express, Firebase (Firestore, Auth, Functions, Storage), Vercel, REST APIs, Postman |
-| **Hardware & Systems Engineering** | C/C++, Arduino (MQ Sensor Arrays), Linux / Bash, Git, GitHub Actions, Markdown |
+| **Physics, Space & Scientific Computing** | Python, NumPy, SciPy, Matplotlib, REBOUND, Pandas, HDF5, STAC API, Jupyter |
+| **Writing, Publishing & Design** | LaTeX, Markdown, Canva, Figma, Editorial Review, Technical Documentation |
+| **Frontend & Web Platforms** | TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Three.js, HTML5 / CSS3 |
+| **Backend, Cloud & Hardware** | Node.js, Firebase (Firestore, Auth, Hosting), Vercel, Arduino, Raspberry Pi Pico 2 W, Windows, Git & GitHub |
 
 ---
 
 ### Selected Repositories
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Adel-333/Error-404-Earth-System-Trend-Detective">Earth System Trend Detective (Error 404)</a></h3>
+      <p>NASA Space Apps Challenge 2026 project by Team Error 404. Interactive Earth observation and environmental trend analysis platform built to explore long-term planetary and climate signals.</p>
+      <p>
+        <img src="https://img.shields.io/badge/NASA_Space_Apps-2026-0B3D91?style=flat-square" />
+        <img src="https://img.shields.io/badge/TypeScript-Web_App-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Earth_Systems-Space-059669?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Adel-333/SkinSnap">SkinSnap</a></h3>
+      <p>Photo-first dermatological screening and standardized optical capture system combining a Raspberry Pi Pico 2 W sensor rig (distance and lux gating), EfficientNet-B2 ONNX inference, and a Firebase clinical portal.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React_&_Vite-PWA-61DAFB?style=flat-square&logo=react&logoColor=black" />
+        <img src="https://img.shields.io/badge/AI-ONNX_/_FastAPI-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/Hardware-Pico_2_W-00979D?style=flat-square" />
+      </p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Adel-333/AQUASPECT">AQUASPECT</a></h3>
@@ -84,23 +105,23 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Adel-333/astro-workshop">AstraVale Workshop</a></h3>
-      <p>Interactive web application for the AstraVale Astrophotography Workshop, featuring real-time 3D Three.js particle starfields, structured curriculum modules, celestial image gallery, and attendee onboarding workflows.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Graphics-Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/UI-Modular_CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
-        <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/Adel-333/YPWC-Publication-Site">YPWC Publication Site</a></h3>
       <p>Web publication platform built for the Young Physicists Writing Committee (YPWC) to publish research articles, editorial reviews, handbook volumes, and scientific explainers.</p>
       <p>
         <img src="https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js&logoColor=white" />
         <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" />
         <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Adel-333/astro-workshop">AstraVale Workshop</a></h3>
+      <p>Interactive web application for the AstraVale Astrophotography Workshop, featuring real-time 3D Three.js particle starfields, structured curriculum modules, celestial image gallery, and attendee onboarding workflows.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Graphics-Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
+        <img src="https://img.shields.io/badge/UI-Modular_CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
       </p>
     </td>
     <td width="50%" valign="top">
