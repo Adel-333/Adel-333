@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1329,50:1e293b,100:0369a1&height=220&section=header&text=Adel%20Mohamed&fontSize=42&fontAlignY=38&fontColor=f8fafc&desc=Physics%20%26%20Astronomy%20%7C%20Space%20Engineering%20%7C%20Writing%20%26%20Software&descFontSize=16&descAlignY=62&descColor=94a3b8" width="100%" alt="Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Adel Mohamed - Header Banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Physics%2C+Astronomy+%26+Astrophysical+Modeling;Space+Engineering+%26+Earth+Observation+Systems;Scientific+Writing%2C+Research+%26+Publishing;Full-Stack+Software+%26+Hardware+Telemetry" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=600&size=19&duration=3000&pause=1200&color=38BDF8&center=true&vCenter=true&width=700&lines=Physics%2C+Astronomy+%26+Astrophysical+Modeling;Space+Engineering+%26+Earth+Observation;Scientific+Writing%2C+Research+%26+Publishing;Full-Stack+Software+%26+Sensor+Systems" alt="Typing Animation" />
 </div>
 
 <div align="center">
@@ -141,12 +141,12 @@
 ### Activity & Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Adel-333&show_icons=true&hide_rank=true&hide=issues,prs&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=Adel-333&show_icons=true&hide_rank=true&hide=issues,prs&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" height="165" alt="GitHub Stats" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Adel-333&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" height="165" alt="Streak Stats" />
 </div>
 
 <div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
 </div>
 
 ---
@@ -168,5 +168,5 @@
 <br />
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369a1,50:1e293b,100:0b1329&height=100&section=footer" width="100%" alt="Footer Wave" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
 </div>
