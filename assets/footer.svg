@@ -1,24 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 100" width="1200" height="100" role="img" aria-label="Footer">
   <defs>
-    <linearGradient id="fg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0369a1" />
-      <stop offset="50%" stop-color="#1e293b" />
-      <stop offset="100%" stop-color="#0b1329" />
+    <linearGradient id="fgDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#072c4a" />
+      <stop offset="50%" stop-color="#0b1329" />
+      <stop offset="100%" stop-color="#050a18" />
+    </linearGradient>
+    <linearGradient id="fgWave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#0c4a6e" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#0b1329" stop-opacity="0.4" />
     </linearGradient>
     <style>
-      .fw {
-        animation: fdrift 10s ease-in-out infinite alternate;
-      }
-      @keyframes fdrift {
-        0% { transform: translateX(0px); }
-        100% { transform: translateX(-160px); }
-      }
+      .fw1 { animation: fdrift1 10s ease-in-out infinite alternate; will-change: transform; }
+      .fw2 { animation: fdrift2 13s ease-in-out infinite alternate; will-change: transform; }
+      @keyframes fdrift1 { 0% { transform: translateX(0px); } 100% { transform: translateX(-160px); } }
+      @keyframes fdrift2 { 0% { transform: translateX(-140px); } 100% { transform: translateX(0px); } }
     </style>
   </defs>
   <clipPath id="fc">
     <rect x="0" y="0" width="1200" height="100" />
   </clipPath>
   <g clip-path="url(#fc)">
-    <path class="fw" d="M0,34 Q187,6 375,34 T750,34 T1125,34 T1500,34 L1500,100 L0,100 Z" fill="url(#fg)" />
+    <path class="fw1" d="M0,34 Q187,6 375,34 T750,34 T1125,34 T1500,34 L1500,100 L0,100 Z" fill="url(#fgDark)" />
+    <path class="fw2" d="M0,42 Q187,18 375,42 T750,42 T1125,42 T1500,42 L1500,100 L0,100 Z" fill="url(#fgWave)" />
   </g>
 </svg>
