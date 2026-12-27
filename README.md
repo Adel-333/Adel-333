@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Adel Mohamed - Header Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Adel Mohamed Wasfy Elwakeel - Header Banner" />
 </div>
 
 <div align="center">
@@ -16,45 +16,34 @@
 
 </div>
 
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+---
 
 ### Focus Areas
 
-- **Physics, Astronomy & Astrophysics**: Dynamical modeling of primordial black holes in globular clusters using two-component King models, direct N-body leapfrog validations in REBOUND, and astrophotography outreach.
-- **Space Engineering & Earth Observation**: Satellite remote sensing, hyperspectral data processing (Planet Tanager-1, 426 bands), multispectral time stacks (Sentinel-2 L2A), and Earth system trend analysis for space applications.
-- **Scientific Writing & Publishing**: Authoring and editing research papers, technical handbooks, academic portfolios in LaTeX, and building digital publication portals for young physicists.
-- **Software & Hardware-Integrated Systems**: Full-stack web platforms (TypeScript, React, Next.js, Firebase), AI-assisted screening pipelines, and microcontroller sensor telemetry systems.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Physics, Astronomy &amp; Astrophysics</strong>
+      <p>Dynamical modeling of primordial black holes in globular clusters using two-component King models, direct N-body leapfrog validations in REBOUND, and astrophotography outreach.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Space Engineering &amp; Earth Observation</strong>
+      <p>Satellite remote sensing, hyperspectral data processing (Planet Tanager-1, 426 bands), multispectral time stacks (Sentinel-2 L2A), and Earth system trend analysis for space applications.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Scientific Writing &amp; Publishing</strong>
+      <p>Authoring and editing research papers, technical handbooks, academic portfolios in LaTeX, and building digital publication portals for young physicists.</p>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Software &amp; Hardware-Integrated Systems</strong>
+      <p>Full-stack web platforms (TypeScript, React, Next.js, Firebase), AI-assisted screening pipelines, and microcontroller sensor telemetry systems.</p>
+    </td>
+  </tr>
+</table>
 
-<details>
-  <summary><strong>Explore Research, Publishing & Engineering Highlights</strong></summary>
-  <br />
-  <table>
-    <tr>
-      <td width="50%" valign="top">
-        <strong>Astrophysics &amp; Space Systems</strong>
-        <ul>
-          <li>Two-component King model solvers &amp; REBOUND N-body velocity dispersion checks</li>
-          <li>NASA Space Apps Challenge 2026: Earth System Trend Detective (Team Error 404)</li>
-          <li>Hyperspectral &amp; Sentinel-2 L2A water quality anomaly pipelines</li>
-        </ul>
-      </td>
-      <td width="50%" valign="top">
-        <strong>Writing, Publishing &amp; Software</strong>
-        <ul>
-          <li>Young Physicists Writing Committee (YPWC) editorial &amp; publishing portal</li>
-          <li>LaTeX scientific manuscripts, technical portfolios &amp; calculation handouts</li>
-          <li>Hardware-guided web apps with Raspberry Pi Pico 2 W, Arduino, ONNX &amp; Firebase</li>
-        </ul>
-      </td>
-    </tr>
-  </table>
-</details>
-
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+---
 
 ### Technical Toolset
 
@@ -69,9 +58,7 @@
   </a>
 </div>
 
-<details>
-  <summary><strong>View Full Categorized Stack</strong></summary>
-  <br />
+<br />
 
 | Category | Tools & Technologies |
 | :--- | :--- |
@@ -80,11 +67,7 @@
 | **Frontend & Web Platforms** | TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Three.js, CSS3 |
 | **Backend, Cloud & Hardware** | Node.js, Firebase (Firestore, Auth, Hosting), Vercel, Arduino, Raspberry Pi Pico 2 W, Windows, Git & GitHub |
 
-</details>
-
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+---
 
 ### Selected Repositories
 
@@ -171,9 +154,7 @@
   </tr>
 </table>
 
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+---
 
 ### Activity & Statistics
 
@@ -186,9 +167,7 @@
   <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook,html&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
 </div>
 
-<br />
-<img src="./assets/divider.svg" width="100%" alt="" />
-<br />
+---
 
 ### Contact
 
