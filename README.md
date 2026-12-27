@@ -20,12 +20,12 @@
 
 ### What I Work On
 
-I study physics and astronomy, build software for space and Earth observation projects, and spend a lot of time writing and publishing scientific work.
+I study physics and astronomy while building software around space data. Writing and publishing scientific material takes up just as much of my time as coding does.
 
-- **Physics & Astrophysics:** Two-component King models for primordial black holes in globular clusters, checked against direct N-body runs in REBOUND. I also run astrophotography workshops.
-- **Space Engineering & Earth Observation:** Working with satellite data (Planet Tanager-1 hyperspectral bands and Sentinel-2 L2A) to track water quality and long-term Earth system trends.
-- **Writing & Publishing:** Writing and editing research papers, LaTeX handbooks, and running the digital publication site for the Young Physicists Writing Committee (YPWC).
-- **Software & Hardware:** Full-stack web apps in TypeScript, React, Next.js, and Firebase, plus microcontroller sensor rigs on Arduino and Raspberry Pi Pico 2 W.
+- **Physics & Astrophysics:** Two-component King models for primordial black holes in globular clusters, verified with direct N-body runs in REBOUND. I also teach astrophotography workshops.
+- **Space Engineering & Earth Observation:** Processing Planet Tanager-1 hyperspectral scenes alongside Sentinel-2 L2A time stacks to monitor water quality and track Earth system trends.
+- **Writing & Publishing:** Authoring LaTeX handbooks and managing the publication portal for the Young Physicists Writing Committee (YPWC).
+- **Software & Hardware:** Full-stack web apps in TypeScript with React and Firebase, connected to microcontroller sensor setups on Arduino or Raspberry Pi Pico 2 W.
 
 ---
 
@@ -51,56 +51,56 @@ I study physics and astronomy, build software for space and Earth observation pr
 ### Projects
 
 #### [Earth System Trend Detective (Error 404)](https://github.com/Adel-333/Error-404-Earth-System-Trend-Detective)
-Built with Team Error 404 for the 2026 NASA Space Apps Challenge. A TypeScript web app for inspecting Earth observation records and environmental shifts over time.
+Built with Team Error 404 for the 2026 NASA Space Apps Challenge. It is a TypeScript web app for inspecting Earth observation records over time.
 
 `NASA Space Apps 2026` · `TypeScript` · `Earth Observation`
 
 ---
 
 #### [SkinSnap](https://github.com/Adel-333/SkinSnap)
-A photo-first skin screening prototype. It pairs a Raspberry Pi Pico 2 W capture rig (distance and lux gating) with an EfficientNet-B2 ONNX model, a FastAPI backend, and a Firebase portal.
+A photo-first skin screening prototype. A Raspberry Pi Pico 2 W rig gates distance and lighting before sending frames to an EfficientNet-B2 ONNX model running behind FastAPI and Firebase.
 
 `JavaScript` · `Python` · `ONNX` · `Pico 2 W`
 
 ---
 
 #### [AQUASPECT](https://github.com/Adel-333/AQUASPECT)
-A Python pipeline that turns Planet Tanager-1 hyperspectral scenes and Sentinel-2 L2A time series into water quality metrics and anomaly flags.
+A Python pipeline that converts Planet Tanager-1 hyperspectral bands and Sentinel-2 L2A data into water quality metrics.
 
 `Python` · `Tanager-1 & Sentinel-2` · `MIT`
 
 ---
 
 #### [GAAC Platform](https://github.com/Adel-333/GAAC)
-The exam and competition system for the Global Astronomy & Astrophysics Challenge. Handles team auth, proctoring checks, automated grading, and QR certificates.
+The exam engine for the Global Astronomy & Astrophysics Challenge. It manages team accounts with proctoring checks, automated grading, and QR certificate verification.
 
 `JavaScript` · `Firebase` · `Vercel`
 
 ---
 
 #### [king-pbh-validation](https://github.com/Adel-333/king-pbh-validation)
-Numerical solvers for two-component King models (stars + primordial black holes) validated with N-body leapfrog simulations in REBOUND.
+Numerical solvers for two-component King models (stars plus primordial black holes) checked against N-body leapfrog simulations in REBOUND.
 
 `Python` · `REBOUND` · `Astrophysics`
 
 ---
 
 #### [YPWC Publication Site](https://github.com/Adel-333/YPWC-Publication-Site)
-Publishing portal for the Young Physicists Writing Committee (YPWC), hosting research articles, handbook volumes, and editorial reviews.
+Digital publishing portal for the Young Physicists Writing Committee (YPWC) where we host research papers and handbook volumes.
 
 `TypeScript` · `Python` · `LaTeX`
 
 ---
 
 #### [AstraVale Workshop](https://github.com/Adel-333/astro-workshop)
-Website for the AstraVale Astrophotography Workshop with a Three.js starfield, lesson modules, and an image gallery.
+Workshop site built with a Three.js starfield for teaching astrophotography.
 
 `JavaScript` · `Three.js` · `CSS`
 
 ---
 
 #### [Chem Trace](https://github.com/Adel-333/Chem--Trace)
-Arduino sensor telemetry setup for detecting ammonia and hydrogen gas byproducts using calibrated MQ-135 and MQ-2 arrays (95.57% test accuracy).
+Arduino sensor telemetry setup built with MQ-135 and MQ-2 gas arrays for ammonia and hydrogen detection at 95.57% test accuracy.
 
 `Arduino` · `MQ-135 / MQ-2`
 
