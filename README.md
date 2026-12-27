@@ -16,22 +16,51 @@
 
 </div>
 
----
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
 
 ### Focus Areas
 
 - **Physics, Astronomy & Astrophysics**: Dynamical modeling of primordial black holes in globular clusters using two-component King models, direct N-body leapfrog validations in REBOUND, and astrophotography outreach.
 - **Space Engineering & Earth Observation**: Satellite remote sensing, hyperspectral data processing (Planet Tanager-1, 426 bands), multispectral time stacks (Sentinel-2 L2A), and Earth system trend analysis for space applications.
 - **Scientific Writing & Publishing**: Authoring and editing research papers, technical handbooks, academic portfolios in LaTeX, and building digital publication portals for young physicists.
-- **Software & Hardware-Integrated Systems**: Full-stack web platforms (React, Next.js, TypeScript, Firebase), AI-assisted screening pipelines, and microcontroller sensor telemetry systems.
+- **Software & Hardware-Integrated Systems**: Full-stack web platforms (TypeScript, React, Next.js, Firebase), AI-assisted screening pipelines, and microcontroller sensor telemetry systems.
 
----
+<details>
+  <summary><strong>Explore Research, Publishing & Engineering Highlights</strong></summary>
+  <br />
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <strong>Astrophysics &amp; Space Systems</strong>
+        <ul>
+          <li>Two-component King model solvers &amp; REBOUND N-body velocity dispersion checks</li>
+          <li>NASA Space Apps Challenge 2026: Earth System Trend Detective (Team Error 404)</li>
+          <li>Hyperspectral &amp; Sentinel-2 L2A water quality anomaly pipelines</li>
+        </ul>
+      </td>
+      <td width="50%" valign="top">
+        <strong>Writing, Publishing &amp; Software</strong>
+        <ul>
+          <li>Young Physicists Writing Committee (YPWC) editorial &amp; publishing portal</li>
+          <li>LaTeX scientific manuscripts, technical portfolios &amp; calculation handouts</li>
+          <li>Hardware-guided web apps with Raspberry Pi Pico 2 W, Arduino, ONNX &amp; Firebase</li>
+        </ul>
+      </td>
+    </tr>
+  </table>
+</details>
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
 
 ### Technical Toolset
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,tailwind,react,nextjs,vite,nodejs,firebase&perline=11" alt="Tech Stack Row 1" />
+    <img src="https://skillicons.dev/icons?i=python,ts,js,css,tailwind,react,nextjs,vite,nodejs,firebase&perline=10" alt="Tech Stack Row 1" />
   </a>
 </div>
 <div align="center" style="margin-top: 6px;">
@@ -40,16 +69,22 @@
   </a>
 </div>
 
-<br />
+<details>
+  <summary><strong>View Full Categorized Stack</strong></summary>
+  <br />
 
 | Category | Tools & Technologies |
 | :--- | :--- |
 | **Physics, Space & Scientific Computing** | Python, NumPy, SciPy, Matplotlib, REBOUND, Pandas, HDF5, STAC API, Jupyter |
 | **Writing, Publishing & Design** | LaTeX, Markdown, Canva, Figma, Editorial Review, Technical Documentation |
-| **Frontend & Web Platforms** | TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Three.js, HTML5 / CSS3 |
+| **Frontend & Web Platforms** | TypeScript, JavaScript, Next.js, React, Vite, Tailwind CSS, Three.js, CSS3 |
 | **Backend, Cloud & Hardware** | Node.js, Firebase (Firestore, Auth, Hosting), Vercel, Arduino, Raspberry Pi Pico 2 W, Windows, Git & GitHub |
 
----
+</details>
+
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
 
 ### Selected Repositories
 
@@ -68,8 +103,8 @@
       <h3><a href="https://github.com/Adel-333/SkinSnap">SkinSnap</a></h3>
       <p>Photo-first dermatological screening and standardized optical capture system combining a Raspberry Pi Pico 2 W sensor rig (distance and lux gating), EfficientNet-B2 ONNX inference, and a Firebase clinical portal.</p>
       <p>
-        <img src="https://img.shields.io/badge/React_&_Vite-PWA-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/AI-ONNX_/_FastAPI-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-React_PWA-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Python-FastAPI_/_ONNX-3776AB?style=flat-square&logo=python&logoColor=white" />
         <img src="https://img.shields.io/badge/Hardware-Pico_2_W-00979D?style=flat-square" />
       </p>
     </td>
@@ -88,8 +123,8 @@
       <h3><a href="https://github.com/Adel-333/GAAC">GAAC Platform</a></h3>
       <p>Full-stack examination platform and tournament engine for the Global Astronomy & Astrophysics Challenge. Features proctoring telemetry, MediaPipe face monitoring, team authentication, automated scoring, and verifiable QR certificates.</p>
       <p>
+        <img src="https://img.shields.io/badge/JavaScript-ES6_Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/Firebase-Backend-FFCA28?style=flat-square&logo=firebase&logoColor=black" />
-        <img src="https://img.shields.io/badge/Frontend-ES6_Modules-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
         <img src="https://img.shields.io/badge/Deploy-Vercel-black?style=flat-square&logo=vercel&logoColor=white" />
       </p>
     </td>
@@ -101,16 +136,16 @@
       <p>
         <img src="https://img.shields.io/badge/Astrophysics-N--Body-8B5CF6?style=flat-square" />
         <img src="https://img.shields.io/badge/Engine-REBOUND-3B82F6?style=flat-square" />
-        <img src="https://img.shields.io/badge/Python-SciPy_/_NumPy-3776AB?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-SciPy_/_NumPy-3776AB?style=flat-square&logo=python&logoColor=white" />
       </p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Adel-333/YPWC-Publication-Site">YPWC Publication Site</a></h3>
       <p>Web publication platform built for the Young Physicists Writing Committee (YPWC) to publish research articles, editorial reviews, handbook volumes, and scientific explainers.</p>
       <p>
-        <img src="https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+        <img src="https://img.shields.io/badge/TypeScript-Next.js_15-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+        <img src="https://img.shields.io/badge/Python-Editorial_Pipeline-3776AB?style=flat-square&logo=python&logoColor=white" />
+        <img src="https://img.shields.io/badge/LaTeX-Publishing-008080?style=flat-square&logo=latex&logoColor=white" />
       </p>
     </td>
   </tr>
@@ -119,8 +154,8 @@
       <h3><a href="https://github.com/Adel-333/astro-workshop">AstraVale Workshop</a></h3>
       <p>Interactive web application for the AstraVale Astrophotography Workshop, featuring real-time 3D Three.js particle starfields, structured curriculum modules, celestial image gallery, and attendee onboarding workflows.</p>
       <p>
-        <img src="https://img.shields.io/badge/Graphics-Three.js-000000?style=flat-square&logo=three.js&logoColor=white" />
-        <img src="https://img.shields.io/badge/UI-Modular_CSS-1572B6?style=flat-square&logo=css3&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-Three.js-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/CSS-Modular_UI-1572B6?style=flat-square&logo=css3&logoColor=white" />
         <img src="https://img.shields.io/badge/Status-Completed-success?style=flat-square" />
       </p>
     </td>
@@ -136,7 +171,9 @@
   </tr>
 </table>
 
----
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
 
 ### Activity & Statistics
 
@@ -146,10 +183,12 @@
 </div>
 
 <div align="center" style="margin-top: 10px;">
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Adel-333&layout=compact&hide=jupyter%20notebook,html&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" height="165" alt="Top Languages" />
 </div>
 
----
+<br />
+<img src="./assets/divider.svg" width="100%" alt="" />
+<br />
 
 ### Contact
 
